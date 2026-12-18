@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hello world, I'm MilenaDanielsson5564 💡
 
-<!--
-**MilenaDanielsson5564/MilenaDanielsson5564** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Small tools, big plans. Self-taught developer.
 
-Here are some ideas to get you started:
+> Data scientist • HTML & CSS • native Thai, fluent Hindi • mechanical keyboards
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Learning German and Malay
+- 💬 Ask me about Linux
+- 📍 Based in Maribor, Slovenia
+- 🔭 Currently building a notes app
+- `TypeScript & Next.js`
+- `Lua`
+- `Swift`
+- `TypeScript & Node.js`
+- `Kotlin & Android`
+- Loves skateboarding and anime
+- Usually outside when the weather cooperates
+- ⚡ I have a folder called misc that I never open.
